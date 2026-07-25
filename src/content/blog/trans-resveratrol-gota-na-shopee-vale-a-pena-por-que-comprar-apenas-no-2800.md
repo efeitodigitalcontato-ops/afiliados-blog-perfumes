@@ -3,7 +3,7 @@ title: "Trans Resveratrol Gota na Shopee Vale a Pena? Por Que Comprar Apenas no 
 description: "Veja a análise completa do Trans Resveratrol Gota para combater rugas, linhas de expressão, melasma e flacidez."
 pubDate: "2026-07-25"
 category: "reviews"
-heroImage: "undefined"
+heroImage: "/images/posts/resveratrol_single_83.webp"
 affiliateLink: "https://ev.braip.com/ref?pv=pro0d775&af=afig5gmzzm"
 tags: ["trans resveratrol gota", "resveratrol", "rejuvenescimento", "colageno", "pele jovem", "2026"]
 ---
